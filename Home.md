@@ -25,7 +25,6 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * Elev: Som bruger vil jeg kunne søge på elever på TEC, så jeg kan få overblik over, hvilke fag de har og hvem der underviser i faget
 
 #### Studieteknik UI Design
-* [Use Case beskrivelser](https://github.com/AndersNorgreen/Studieteknik/wiki/Use-Case-Descriptions)
 * [Use Case Model](https://github.com/AndersNorgreen/Studieteknik/wiki/Use-Case-Model-TEC-App)
 * [Wire Frame Model](https://github.com/AndersNorgreen/Studieteknik/wiki/Wire-Frame-Model)
 * [Mock-Up Model](https://github.com/AndersNorgreen/Studieteknik/wiki/Mock-Up-Model)
