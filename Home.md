@@ -20,4 +20,4 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * Scenarie 3: Agile (Vandfald kan også bruges, men da projektet er af lidt større karakter, er der nok noget at vinde ved at anvende agile)
 
 #### User Story for søgemaskinen for H3 forløb
-*
+* Som bruger vil jeg kunne søge på elev/kurser/lærere, så jeg kan se hvilke elever, der tager hvilke kurser og hvilke lærere, der underviser i kurserne
