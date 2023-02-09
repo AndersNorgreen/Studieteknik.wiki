@@ -20,7 +20,7 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * Scenarie 3: Agile (Vandfald kan også bruges, men da projektet er af lidt større karakter, er der nok noget at vinde ved at anvende agile)
 
 #### User Story for søgemaskinen for H3 forløb
-* Som bruger vil jeg kunne søge på fag udbudt på TEC, så jeg hurtigt kan se hvilke elever og lærere, der er tilknytte et bestemt fag
+* Som bruger vil jeg kunne søge på fag udbudt på TEC, så jeg hurtigt kan se hvilke elever og lærere, der er tilknyttet et bestemt fag
 
 #### Studieteknik UI Design
 * [Use Case beskrivelser](https://github.com/AndersNorgreen/Studieteknik/wiki/Use-Case-Descriptions)
