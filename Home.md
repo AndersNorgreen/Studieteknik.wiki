@@ -24,5 +24,5 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 #### Studieteknik UI Design
 * [Use Case Model](https://github.com/AndersNorgreen/Studieteknik/wiki/Use-Case-Model-TEC-App)
-* [Wire Frame Model]()
+* [Wire Frame Model](https://github.com/AndersNorgreen/Studieteknik/wiki/Wire-Frame-Model)
 * [Mock-Up Model]()
